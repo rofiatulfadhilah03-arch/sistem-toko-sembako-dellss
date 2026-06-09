@@ -1,0 +1,1 @@
+Versi HTML static dari sistem penjualan sembako. Desain CSS utama dipertahankan dari versi PHP. Data tersimpan di localStorage browser. Akun: admin/admin123, kasir/kasir123. Untuk Vercel, upload isi folder ini dengan index.html di root.
